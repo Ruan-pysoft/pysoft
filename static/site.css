@@ -285,3 +285,28 @@ pre {
     border-width: 2px;
   }
 }
+
+details {
+  border: 1px solid white;
+  border-radius: 0.2em;
+  padding: 0.1em 0.2em;
+  margin: 0.5em 3em;
+}
+
+details>summary {
+  border: 1px solid white;
+  border-radius: 0.2em;
+  padding: 0.1em;
+
+  font-size: 14px;
+}
+
+details>summary:before {
+  content: "> ";
+  color: var(--decoration-color);
+}
+
+details[open]>summary:before {
+  content: "v ";
+  color: var(--decoration-color);
+}

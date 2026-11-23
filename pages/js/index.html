@@ -51,7 +51,7 @@ ${head_extra = }$$"<script defer>
 
 	    function storeUrl() {
 	        const code = btoa(document.getElementById('jssource').value);
-	        const url = 'https://pysoft.co.za/js.html?code=' + code;
+	        const url = 'https://pysoft.co.za/js?code=' + code;
 
 	        // See https://stackoverflow.com/questions/9456289/how-to-make-a-div-visible-and-invisible-with-javascript
 	        var urldisplay = document.getElementById('urldisplay');
@@ -100,5 +100,5 @@ ${header();}$
 
 <p id='urldisplay' style='display=none;visibility=hidden;'></p>
 
-<p>Feel free to view the page source by pressing ctrl+U if using any major browser on PC, or by pasting <code>view-source:https://pysoft.co.za/js.html</code> into the url bar if using Firefox or Chrome on Android.</p>
+<p>Feel free to view the page source by pressing ctrl+U if using any major browser on PC, or by pasting <code>view-source:https://pysoft.co.za/js</code> into the url bar if using Firefox or Chrome on Android.</p>
 ${footer();}$
