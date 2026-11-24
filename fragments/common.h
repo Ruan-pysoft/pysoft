@@ -39,7 +39,7 @@ ${void footer(void) {}$
 $[toggle_ignore]$
     </main>
     <footer id="footer">
-        <p>&copy; 2023&mdash;2026 <a href="https://pysoft.co.za">Ruan</a></p>
+        <p>&copy;&nbsp;2023&mdash;2026 <a href="https://pysoft.co.za">Ruan</a></p>
         <p>Some css from <a href="https://hastysite.h3rald.com">HastySite</a></p>
         <p>
             Website content licensed under the 
