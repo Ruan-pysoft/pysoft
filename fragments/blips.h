@@ -79,7 +79,7 @@ struct blip parse_blip(const char *blip_name, const char *blip_path) {
         );
 
         blip.hour = (time_begin[0]-'0')*10 + (time_begin[1]-'0');
-        blip.minute = (time_begin[0]-'0')*10 + (time_begin[1]-'0');
+        blip.minute = (time_begin[3]-'0')*10 + (time_begin[4]-'0');
 
         assert(blip.hour < 24);
         assert(blip.minute < 60);
