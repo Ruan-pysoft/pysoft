@@ -91,7 +91,6 @@ da_foreach(struct blip, blip, &blips) {
 	const char *month = months[blip->month-1];
 
 	String_Builder sb = {0};
-	sb_append_cstr(&sb, "&lt;p&gt;");
 	for (const char *ch = blip->content; *ch; ++ch) {
 		if (strncmp(ch, "src=\"/", 6) == 0) {
 			// probably not the safest way to do this, but it's a quick hack which should work...
@@ -110,7 +109,6 @@ da_foreach(struct blip, blip, &blips) {
 			da_append(&sb, *ch);
 		}
 	}
-	sb_append_cstr(&sb, "&lt;/p&gt;");
 	sb_append_null(&sb);
 
 }$
