@@ -1,0 +1,17 @@
+offwego 21:47
+
+<p>And tomorrow morning we're leaving for cederberg!</p>
+
+<p>As an aside, I weighed myself today, and I'm about 59kg, yikes! Let's see how much weight I can pick up over the next twenty-ish days, even with the heavy hiking hopefully I'll eat enough to make up the difference.</p>
+
+<hr>
+
+<p>I'm also thinking, I wanna move my website's generator over from its current C implementation to Odin. Odin is just so much nicer to work with, it's got a nice fully-featured stdlib, plus it's got decent compile times – none of which C++ has. (Not to mention Odin is just a <em>joy</em> to work with, which is definitely <em>not</em> the case for C++ in general.)</p>
+
+<p>But before I get sidetracked with that, I think I should "finish up" at least four of my various projects (that is, get them in a decent, presentable, "<abbr title="Minimum Viable Product">MVP</abbr>" state that I can show off) and document them on my website. And I generally need to give my website content some <abbr title="Tender Loving Care">TLC</abbr> before I even think of rewriting the backend.</p>
+
+<p>Of course, Odin's compile times aren't as fast as C with gcc, nevermind tcc, mostly because it has an LLVM backend (as far as I'm aware), and I'm already feeling the compile times with my C backend<sup><a href="#fn1" id="fnref1" class="footnote-ref">1</a></sup> (each webpage, in general, is its own C program that needs to be compiled and ran). So what's my plan that the build time doesn't become unbearable with Odin? Well, I was thinking its a lot more reasonable to make it all one big program, with each page its own procedure (and associated machinery to run them all), which should actually bring <em>down</em> the total build time for my website! :D<p>
+
+<div class="footnote" id="fn1"><sup><a href="#fnref1" class="footnote-backref">^1</a></sup> Actually, I'm talking nonsense here, I just ran my script to generate all my site's content, and it finishes in less than two seconds. I don't know why or how I got it in my head that generating the site was starting to take long...</div>
+
+<p>This should be a lot more reasonable, since I can define procedures and types &amp;c inside of procedures in Odin, which I can't do inside a C function. There's also nicer runtime reflection and built-in dynamic arrays and a context system &amp;c &amp;c which just all makes it easier to have my whole website as a single program rather than a bunch of different programs.</p>
